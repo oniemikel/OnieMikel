@@ -28,8 +28,8 @@
 - 🎓 社会・情報科学、データサイエンスに必要な知識・スキルを学習中  
 - 🏃‍♂️ 三段跳を練習中  
 - 🎹 ピアノ少し弾けます  
-- 💻 Web開発に興味あり  
-- 🏆 競技プログラミングが好き
+- 🌐 Web開発に興味あり  
+- 💻 プログラミングが好き
 
 ## 🌱 目標
 - データサイエンティストとして活躍できる人材になる  
@@ -47,8 +47,8 @@
 - 🎓 Learning **social & information sciences** and skills needed for **data science**  
 - 🏃‍♂️ Practicing **triple jump**  
 - 🎹 Playing a little **piano**  
-- 💻 Interested in **Web Development**  
-- 🏆 Passionate about **Competitive Programming**
+- 🌐 Interested in **Web Development**  
+- 💻 Passionate about **Programming**
 
 ## 🌱 Goals
 - Become a **data scientist** capable of practical work  
@@ -74,14 +74,14 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
 </p>
 
-<h3 align="center">プラットフォーム/デプロイ/ホスティング(Platforms/Deployment)</h3>
+<h3 align="center">プラットフォーム/デプロイ/ホスティング(Platforms/Deployment/Hosting)</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,nodejs" />
+  <img src="https://skillicons.dev/icons?i=vercel,nodejs,npm,pnpm,prisma" />
 </p>
 
 <h3 align="center">エディタ/開発ツール(Editors/DevTools)</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,figma,git,github,unity,blender" />
+  <img src="https://skillicons.dev/icons?i=vscode,figma,git,github,unity,blender,obsidian" />
 </p>
 
 ---
