@@ -109,9 +109,9 @@
       </picture>
       <br />
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-winning.vercel.app/?username=oniemikel&theme=algolia&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-winning.vercel.app/?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
-        <img alt="GitHub Trophies" src="https://github-profile-trophy-winning.vercel.app/?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-oniemikel.vercel.app/?username=oniemikel&theme=algolia&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-oniemikel.vercel.app/?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
+        <img alt="GitHub Trophies" src="https://github-profile-trophy-oniemikel.vercel.app/?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
       </picture>
     </td>
   </tr>
