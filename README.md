@@ -8,16 +8,16 @@
     <img height="25" src="https://komarev.com/ghpvc/?username=oniemikel" alt="Profile views" />
   </a>
   <!-- <a href="https://github.com/oniemikel">
-    <img height="25" src="https://img.shields.io/github/followers/oniemikel?label=follow&logo=github&style=flat" />
+    <img height="25" src="https://img.shields.io/github/followers/oniemikel?label=GitHub%20Followers&style=flat&color=181717&logo=github&logoColor=white" alt="GitHub Followers" />
   </a> -->
   <a href="https://stackoverflow.com/users/31873128/oniemikel">
     <img height="25" src="https://img.shields.io/stackexchange/stackoverflow/r/5720201?label=StackOverflow&logo=stack-overflow&style=flat" />
   </a>
-  <a href="http://qiita.com/oniemikel">
-    <img height="25" src="https://qiita-badge.apiapi.app/s/oniemikel/posts.svg" />
+  <a href="https://qiita.com/oniemikel">
+    <img height="25" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fqiita.com%2Fapi%2Fv2%2Fusers%2Foniemikel&query=%24.items_count&label=Qiita%20Posts&color=55c500&logo=qiita&logoColor=white" alt="Qiita Posts" />
   </a>
-  <a href="http://qiita.com/oniemikel">
-    <img height="25" src="https://qiita-badge.apiapi.app/s/oniemikel/contributions.svg" />
+  <a href="https://qiita.com/oniemikel">
+    <img height="25" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fqiita.com%2Fapi%2Fv2%2Fusers%2Foniemikel&query=%24.followers_count&label=Qiita%20Followers&color=55c500&logo=qiita&logoColor=white" alt="Qiita Followers" />
   </a>
 </p>
 
@@ -88,15 +88,31 @@
 
 <table width="100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td width="55%" align="center">
-      <img src="https://github-readme-stats-oniemikel.vercel.app/api?username=oniemikel&theme=algolia&show_icons=true&mode=weekly&coun_private=true&include_all_commits=true" alt="GitHub Stats" />
-      <br/>
-      <img src="https://github-readme-streak-stats-oniemikel.vercel.app?user=oniemikel&theme=github-dark&border_radius=6&mode=weekly&fire=E95353&border=FFFFFF&stroke=FFFFFF&ring=3B82FF&dates=3672FF" />
+    <td width="50%" align="center" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-oniemikel.vercel.app/api?username=oniemikel&theme=github_dark&show_icons=true&count_private=true&include_all_commits=true" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-oniemikel.vercel.app/api?username=oniemikel&theme=default&show_icons=true&count_private=true&include_all_commits=true" />
+        <img alt="GitHub Stats" src="https://github-readme-stats-oniemikel.vercel.app/api?username=oniemikel&theme=default&show_icons=true&count_private=true&include_all_commits=true" />
+      </picture>
+      <br />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-oniemikel.vercel.app?user=oniemikel&theme=github-dark&border_radius=6&mode=weekly&fire=E95353&ring=3B82FF&dates=3672FF" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats-oniemikel.vercel.app?user=oniemikel&theme=default&border_radius=6&mode=weekly&fire=E95353&ring=3B82FF&dates=3672FF" />
+        <img alt="GitHub Streak Stats" src="https://github-readme-streak-stats-oniemikel.vercel.app?user=oniemikel&theme=default&border_radius=6&mode=weekly&fire=E95353&ring=3B82FF&dates=3672FF" />
+      </picture>
     </td>
-    <td width="54%" align="center">
-      <img src="https://github-readme-stats-oniemikel.vercel.app/api/top-langs?username=oniemikel&show_icons=true&locale=en&theme=github_dark&count_private=true&include_all_commits=true" alt="Top Languages" />
-      <br/>
-      <img src="https://github-profile-trophy-winning.vercel.app/?username=oniemikel&theme=algolia&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" alt="GitHub Trophies" />
+    <td width="50%" align="center" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-oniemikel.vercel.app/api/top-langs?username=oniemikel&show_icons=true&locale=en&theme=github_dark&count_private=true&include_all_commits=true" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-oniemikel.vercel.app/api/top-langs?username=oniemikel&show_icons=true&locale=en&theme=default&count_private=true&include_all_commits=true" />
+        <img alt="Top Languages" src="https://github-readme-stats-oniemikel.vercel.app/api/top-langs?username=oniemikel&show_icons=true&locale=en&theme=default&count_private=true&include_all_commits=true" />
+      </picture>
+      <br />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-winning.vercel.app/?username=oniemikel&theme=algolia&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-winning.vercel.app/?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
+        <img alt="GitHub Trophies" src="https://github-profile-trophy-winning.vercel.app/?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
+      </picture>
     </td>
   </tr>
 </table>
