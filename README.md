@@ -86,6 +86,7 @@
 
 ---
 
+<center>
 <table width="100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td width="50%" align="center" valign="top">
@@ -107,16 +108,22 @@
         <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-oniemikel.vercel.app/api/top-langs?username=oniemikel&show_icons=true&locale=en&theme=default&count_private=true&include_all_commits=true" />
         <img alt="Top Languages" src="https://github-readme-stats-oniemikel.vercel.app/api/top-langs?username=oniemikel&show_icons=true&locale=en&theme=default&count_private=true&include_all_commits=true" />
       </picture>
-      <br />
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-oniemikel.vercel.app/?username=oniemikel&theme=algolia&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-oniemikel.vercel.app/?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
-        <img alt="GitHub Trophies" src="https://github-profile-trophy-oniemikel.vercel.app/?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=3&rank=-B,-C,-?" />
-      </picture>
     </td>
   </tr>
 </table>
 
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-oniemikel.vercel.app/api?username=oniemikel&theme=algolia&margin-w=15&margin-h=15&column=-1&rank=SSS,SS,S,AAA,AA,A" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-oniemikel.vercel.app/api?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=-1&rank=SSS,SS,S,AAA,AA,A" />
+        <img alt="GitHub Trophies" src="https://github-profile-trophy-oniemikel.vercel.app/api?username=oniemikel&theme=flat&margin-w=15&margin-h=15&column=-1&rank=SSS,SS,S,AAA,AA,A" />
+      </picture>
+    </td>
+  </tr>
+</table>
+</center>
 
 
 ## 🔗 リンク（Links）
